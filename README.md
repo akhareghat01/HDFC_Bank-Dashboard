@@ -10,7 +10,6 @@ BI](https://img.shields.io/badge/Tool-Power%20BI-F2C811?style=for-the-badge&logo
 > performance against targets and understand the bank's loan repayment
 > portfolio.
 
-**👨‍💻 Author:** Armin Khareghat
 
 ------------------------------------------------------------------------
 
@@ -314,6 +313,12 @@ HDFC-Bank-Dashboard/
 ├── Loan Portfolio Overview.png
 └── HDFC_Bank_Dashboard.pbix
 ```
+
+📂 Dataset Files
+This project uses the following six CSV datasets for data cleaning, transformation, analysis, and dashboard development.
+
+📄 Dataset - Fact_Transaction (https://drive.google.com/file/d/13hR0LZ7G4-xJX1RAFrKhtTZMIoVqXgH7/view?usp=sharing)
+All datasets are included in this repository and are available for download and reference.
 
 *Keep the two dashboard image files in the repository root with the same
 filenames, or update the image paths in this README.*
